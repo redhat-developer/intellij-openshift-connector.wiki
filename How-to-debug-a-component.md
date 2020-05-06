@@ -45,7 +45,7 @@ You can stop the debugger by using the usual stop buttons or shortcut in Intelli
 Please note that the component is still running on the cluster and `odo` is also still running on the terminal.
 
 ## See it in Action !
-Below are animations that shows how a debug is performed from the OpenShift view, when a component is already pushed to the cluster.
+Below are animations that shows how a debug is performed from the OpenShift view, when a component is already pushed to the cluster. Click on the image to see the video. 
 
 Java debug: 
 [![Java debug](java-debug-intellij.gif)](https://youtu.be/rMXFwrBjAP0)
