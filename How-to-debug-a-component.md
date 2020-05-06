@@ -48,10 +48,10 @@ Please note that the component is still running on the cluster and `odo` is also
 Below are animations that shows how a debug is performed from the OpenShift view, when a component is already pushed to the cluster.
 
 Java debug: 
-![image](java-debug-intellij.gif)
+[![Java debug](java-debug-intellij.gif)](https://youtu.be/rMXFwrBjAP0)
 
 Node.js debug: 
-![image](nodejs-debug-intellij.gif)
+[![Node.js debug](nodejs-debug-intellij.gif)](https://youtu.be/Bl0gvRLEVTI)
 
 ## FAQ
 
